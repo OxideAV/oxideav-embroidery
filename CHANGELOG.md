@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [0.0.6](https://github.com/OxideAV/oxideav-embroidery/compare/v0.0.5...v0.0.6) - 2026-12-27
+
+### Other
+
+- Require oxideav-core 0.3
+
 ## [0.0.5](https://github.com/OxideAV/oxideav-embroidery/compare/v0.0.4...v0.0.5) - 2026-11-16
 
 ### Other
