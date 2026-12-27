@@ -13,7 +13,7 @@ keywords = ["embroidery", "dst", "pes", "tajima", "brother"]
 categories = ["multimedia::encoding", "parser-implementations"]
 
 [dependencies]
-oxideav-core = { version = "0.1", optional = true }
+oxideav-core = { version = "0.3", optional = true }
 
 [features]
 default = ["registry"]
